@@ -27,7 +27,7 @@ employee_db: dict[int, str] = {
 @app.get("/employee/{emp_id}")
 async def get_employee(emp_id: int = Path(
   title = "Employee ID Key",
-  description = "4-digit internal employee code"
+  description = "4-digit internal employee code",
   ge = 1000,
   le = 10000
 )):
